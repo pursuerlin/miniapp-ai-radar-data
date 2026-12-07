@@ -2,13 +2,13 @@
   "schemaVersion": 2,
   "evaluationComparison": true,
   "pages": {
-    "radar": false,
+    "radar": true,
     "models": true,
     "select": true,
     "practice": true,
     "mine": true
   },
-  "fallback": "models",
+  "fallback": "radar",
   "resources": {
     "skill": true,
     "github": true
@@ -54,7 +54,8 @@
   "modelPolicy": {
     "origins": [
       "domestic",
-      "unknown"
+      "unknown",
+      "overseas"
     ],
     "hiddenProviderIds": [],
     "hiddenModelIds": []
@@ -118,8 +119,8 @@
     "refreshMinutes": 5
   },
   "contract": "mojing-operations-v2",
-  "revision": 16,
-  "version": "cfg-2026-12-07T09-39-27-343Z-46fea1",
-  "updatedAt": "2026-12-07T09:39:27.343Z",
+  "revision": 17,
+  "version": "cfg-2026-12-07T13-47-55-424Z-8529a8",
+  "updatedAt": "2026-12-07T13:47:55.424Z",
   "note": "自定义草稿"
 }
