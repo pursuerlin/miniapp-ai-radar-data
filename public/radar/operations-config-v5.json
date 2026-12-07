@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "pages": {
-    "radar": true,
+    "radar": false,
     "models": true,
     "select": true,
     "practice": true,
@@ -53,8 +53,7 @@
   "modelPolicy": {
     "origins": [
       "domestic",
-      "unknown",
-      "overseas"
+      "unknown"
     ],
     "hiddenProviderIds": [],
     "hiddenModelIds": []
@@ -118,8 +117,8 @@
     "refreshMinutes": 5
   },
   "contract": "mojing-operations-v2",
-  "revision": 15,
-  "version": "cfg-2026-11-24T14-01-49-375Z-d213c4",
-  "updatedAt": "2026-11-24T14:01:49.375Z",
+  "revision": 16,
+  "version": "cfg-2026-12-07T09-39-27-343Z-46fea1",
+  "updatedAt": "2026-12-07T09:39:27.343Z",
   "note": "自定义草稿"
 }
